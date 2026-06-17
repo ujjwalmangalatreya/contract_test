@@ -1,0 +1,32 @@
+{
+  "consumer": {
+    "name": "TestConsumer"
+  },
+  "provider": {
+    "name": "TestProvider"
+  },
+  "interactions": [
+    {
+      "description": "A minimal test interaction",
+      "providerState": "test state",
+      "request": {
+        "method": "GET",
+        "path": "/test"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "test": true
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "pactSpecification": {
+      "version": "2.0.0"
+    }
+  }
+}
