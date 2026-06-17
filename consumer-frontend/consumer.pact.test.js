@@ -29,7 +29,7 @@ describe('User API Pact test', () => {
         },
         body: {
           id: 1,
-          name: "Maitri Services",
+          name: "Ujjwal Mangal Atreya",
         },
       },
     });
@@ -45,7 +45,7 @@ describe('User API Pact test', () => {
       
       expect(response.status).to.equal(200);
       expect(user.id).to.equal(1);
-      expect(user.name).to.equal('Maitri Services');
+      expect(user.name).to.equal('Ujjwal Mangal Atreya');
     });
   });
 });

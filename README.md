@@ -75,7 +75,7 @@ consumer-frontend/pacts/FrontendApp-UserService.json
 ```
 
 That JSON is the contract. Open it — it's readable. It says: "FrontendApp
-expects to call `GET /user/1` and get back `{id: 1, name: "Maitri Services"}`
+expects to call `GET /user/1` and get back `{id: 1, name: "Ujjwal Mangal Atreya"}`
 with a `200` status."
 
 ### 3. Publish the contract to the broker

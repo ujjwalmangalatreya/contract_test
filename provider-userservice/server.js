@@ -11,9 +11,9 @@ app.get("/user/:id", (req, res) => {
   
   if (id === 1) {
     res.set('Content-Type', 'application/json');
-    res.json({ 
-      id: 1, 
-      name: "Maitri Services"  // Match the consumer expectation exactly
+    res.json({
+      id: 1,
+      name: "Ujjwal Mangal Atreya"
     });
   } else {
     res.status(404).json({ 
